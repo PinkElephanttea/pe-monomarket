@@ -11,7 +11,8 @@ If the site feed is broken, the old files stay online.
 """
 import json, os, re, sys, urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 from xml.sax.saxutils import escape
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -67,6 +68,21 @@ def check_description(code, html):
     return ["недозволені теги: " + ", ".join(sorted(bad))] if bad else []
 
 
+def days_to_dispatch(now_utc):
+    """0 = today, 1 = tomorrow... Counts to the next shipping day.
+    ship_weekdays: 1 = Monday ... 7 = Sunday. Before same_day_until on a
+    shipping day -> 0 (the feed switches early to cover sync delays)."""
+    local = now_utc.astimezone(ZoneInfo(CFG.get("timezone", "Europe/Kyiv")))
+    days = set(CFG.get("ship_weekdays", [1, 2, 3, 4, 5]))
+    h, m = map(int, CFG.get("same_day_until", "13:00").split(":"))
+    if local.isoweekday() in days and (local.hour, local.minute) < (h, m):
+        return 0
+    for n in range(1, 8):
+        if (local + timedelta(days=n)).isoweekday() in days:
+            return n
+    return 1
+
+
 def main():
     raw = load_feed()
     root = ET.fromstring(raw)
@@ -76,7 +92,9 @@ def main():
         if vc:
             site[vc] = o
 
-    now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    now_dt = datetime.now(timezone.utc)
+    now = now_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+    dispatch = days_to_dispatch(now_dt)
     pkg = CFG["package"]
     xml = ['<?xml version="1.0" encoding="UTF-8"?>', "<Market>", "<offers>"]
     rows, warnings = [], []
@@ -119,7 +137,7 @@ def main():
             "warehouses": [{"id": CFG["warehouse_id"], "stock": stock}] if in_stock else None,
             "warranty_type": CFG["warranty_type"],
             "warranty_period": CFG["warranty_period"],
-            "days_to_dispatch": CFG["days_to_dispatch"],
+            "days_to_dispatch": c.get("days_to_dispatch", dispatch),
             "manufacture": {"country_code": CFG["country_code"]} if CFG.get("country_code") else None,
         }
         if CFG.get("max_pay_in_parts"):
@@ -171,8 +189,8 @@ def main():
         f.write("\n".join(warnings) + ("\n" if warnings else ""))
     open(os.path.join(OUT, ".nojekyll"), "w").close()
 
-    print("ok: %d offers, %d in stock, %d warnings, updatedAt %s"
-          % (len(rows), sum(r["availability"] for r in rows), len(warnings), now))
+    print("ok: %d offers, %d in stock, %d warnings, days_to_dispatch %d, updatedAt %s"
+          % (len(rows), sum(r["availability"] for r in rows), len(warnings), dispatch, now))
     for w in warnings:
         print("  ! " + w)
 
