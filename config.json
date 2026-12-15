@@ -15,7 +15,7 @@
   "timezone": "Europe/Kyiv",
   "warranty_type": "no",
   "warranty_period": 0,
-  "max_pay_in_parts": 3,
+  "max_pay_in_parts": 7,
   "country_code": "UA",
   "max_pictures": 3,
   "package": {
