@@ -1,0 +1,899 @@
+{
+ "updatedAt": "2026-12-15T10:24:08Z",
+ "total": 47,
+ "data": [
+  {
+   "code": "040M01",
+   "price": 300,
+   "old_price": 320,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "040M05",
+   "price": 350,
+   "old_price": null,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "040M06",
+   "price": 350,
+   "old_price": null,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "040M07",
+   "price": 300,
+   "old_price": 350,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "040MBX01",
+   "price": 300,
+   "old_price": null,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "040MBX05",
+   "price": 300,
+   "old_price": null,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "04MBX06",
+   "price": 300,
+   "old_price": null,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "040MBX07",
+   "price": 300,
+   "old_price": null,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "03UA01",
+   "price": 300,
+   "old_price": 325,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "03UA02",
+   "price": 300,
+   "old_price": 325,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "03UABX01",
+   "price": 280,
+   "old_price": 290,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "03UABX02",
+   "price": 280,
+   "old_price": 290,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "023UA01",
+   "price": 350,
+   "old_price": 375,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "023UA02",
+   "price": 350,
+   "old_price": 375,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "023UABX01",
+   "price": 300,
+   "old_price": null,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "023UABX02",
+   "price": 300,
+   "old_price": null,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "080NB03",
+   "price": 350,
+   "old_price": 390,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "080NB04",
+   "price": 350,
+   "old_price": null,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "080NB07",
+   "price": 350,
+   "old_price": 375,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "02CY01",
+   "price": 300,
+   "old_price": 320,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "02CY02",
+   "price": 350,
+   "old_price": null,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "02CY03",
+   "price": 650,
+   "old_price": null,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "080N02",
+   "price": 800,
+   "old_price": null,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "080N01",
+   "price": 800,
+   "old_price": null,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "080N05",
+   "price": 800,
+   "old_price": null,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "080NBX007",
+   "price": 300,
+   "old_price": null,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "080NBX04",
+   "price": 300,
+   "old_price": null,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "080NBX03",
+   "price": 300,
+   "old_price": null,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "025UA2BX05",
+   "price": 665,
+   "old_price": null,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "026UA2BX06",
+   "price": 665,
+   "old_price": null,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "027UA2BX07",
+   "price": 665,
+   "old_price": null,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "070015",
+   "price": 350,
+   "old_price": 400,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "10P004",
+   "price": 450,
+   "old_price": 550,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "001CK002",
+   "price": 1950,
+   "old_price": 2200,
+   "availability": true,
+   "stock": 1,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 1
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "010MN01",
+   "price": 1170,
+   "old_price": 1300,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "010MN09",
+   "price": 2200,
+   "old_price": 2460,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "010UAN04",
+   "price": 1260,
+   "old_price": 1400,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "020UAN02",
+   "price": 1170,
+   "old_price": 1300,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "010UAN700",
+   "price": 2100,
+   "old_price": 2350,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "015UAN05",
+   "price": 2214,
+   "old_price": 2460,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "010NBN06",
+   "price": 1000,
+   "old_price": 1050,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "010NBN07",
+   "price": 1755,
+   "old_price": 1950,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "010NAN010",
+   "price": 2040,
+   "old_price": 2400,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "08BX03",
+   "price": 700,
+   "old_price": null,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "028UACRS001",
+   "price": 1050,
+   "old_price": 1125,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "029UACRS002",
+   "price": 1995,
+   "old_price": 2200,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  },
+  {
+   "code": "04CYN04",
+   "price": 1450,
+   "old_price": 1595,
+   "availability": true,
+   "stock": 100,
+   "warehouses": [
+    {
+     "id": "pe-main",
+     "stock": 100
+    }
+   ],
+   "warranty_type": "no",
+   "warranty_period": 0,
+   "days_to_dispatch": 1,
+   "manufacture": {
+    "country_code": "UA"
+   }
+  }
+ ]
+}
