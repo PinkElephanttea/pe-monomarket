@@ -1,0 +1,18 @@
+{
+  "brand": "Pink Elephant",
+  "warehouse_id": "pe-main",
+  "fixed_stock": 100,
+  "days_to_dispatch": 1,
+  "warranty_type": "no",
+  "warranty_period": 0,
+  "max_pay_in_parts": null,
+  "country_code": "UA",
+  "max_pictures": 3,
+  "package": {
+    "weight": 0.5,
+    "height": 11,
+    "width": 17,
+    "length": 24
+  },
+  "min_offers": 5
+}
