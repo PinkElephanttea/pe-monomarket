@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T10:24:08Z",
+ "updatedAt": "2026-12-15T11:13:14Z",
  "total": 47,
  "data": [
   {
@@ -19,7 +19,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "040M05",
@@ -38,7 +39,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "040M06",
@@ -57,7 +59,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "040M07",
@@ -76,7 +79,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "040MBX01",
@@ -95,7 +99,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "040MBX05",
@@ -114,7 +119,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "04MBX06",
@@ -133,7 +139,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "040MBX07",
@@ -152,7 +159,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "03UA01",
@@ -171,7 +179,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "03UA02",
@@ -190,7 +199,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "03UABX01",
@@ -209,7 +219,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "03UABX02",
@@ -228,7 +239,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "023UA01",
@@ -247,7 +259,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "023UA02",
@@ -266,7 +279,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "023UABX01",
@@ -285,7 +299,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "023UABX02",
@@ -304,7 +319,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "080NB03",
@@ -323,7 +339,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "080NB04",
@@ -342,7 +359,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "080NB07",
@@ -361,7 +379,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "02CY01",
@@ -380,7 +399,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "02CY02",
@@ -399,7 +419,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "02CY03",
@@ -418,7 +439,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "080N02",
@@ -437,7 +459,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "080N01",
@@ -456,7 +479,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "080N05",
@@ -475,7 +499,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "080NBX007",
@@ -494,7 +519,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "080NBX04",
@@ -513,7 +539,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "080NBX03",
@@ -532,7 +559,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "025UA2BX05",
@@ -551,7 +579,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "026UA2BX06",
@@ -570,7 +599,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "027UA2BX07",
@@ -589,7 +619,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "070015",
@@ -608,7 +639,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "10P004",
@@ -627,7 +659,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "001CK002",
@@ -646,7 +679,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "010MN01",
@@ -665,7 +699,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "010MN09",
@@ -684,7 +719,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "010UAN04",
@@ -703,7 +739,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "020UAN02",
@@ -722,7 +759,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "010UAN700",
@@ -741,7 +779,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "015UAN05",
@@ -760,7 +799,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "010NBN06",
@@ -779,7 +819,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "010NBN07",
@@ -798,7 +839,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "010NAN010",
@@ -817,7 +859,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "08BX03",
@@ -836,7 +879,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "028UACRS001",
@@ -855,7 +899,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "029UACRS002",
@@ -874,7 +919,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   },
   {
    "code": "04CYN04",
@@ -893,7 +939,8 @@
    "days_to_dispatch": 1,
    "manufacture": {
     "country_code": "UA"
-   }
+   },
+   "max_pay_in_parts": 3
   }
  ]
 }
