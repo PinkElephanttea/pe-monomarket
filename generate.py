@@ -9,7 +9,7 @@ Only products listed in products.json go to the feeds; the XML keeps only goods 
 Stock: config fixed_stock (or per-product "stock"), else the site's quantity.
 If the site feed is broken, the old files stay online.
 """
-import json, os, re, sys, urllib.request
+import json, os, re, sys, time, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
@@ -34,8 +34,18 @@ def load_feed():
     if not url:
         sys.exit("HOROSHOP_FEED_URL is not set")
     req = urllib.request.Request(url, headers={"User-Agent": "pe-monomarket-feed/1.0"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read()
+    last = None
+    for attempt in range(4):              # the site sometimes hiccups: retry before failing
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                data = r.read()
+            ET.fromstring(data)           # make sure the whole feed arrived
+            return data
+        except Exception as e:
+            last = e
+            print("feed attempt %d failed: %s" % (attempt + 1, e))
+            time.sleep(20 * (attempt + 1))
+    sys.exit("site feed unavailable after 4 attempts: %s" % last)
 
 
 def txt(el):
@@ -72,6 +82,8 @@ def days_to_dispatch(now_utc):
     """0 = today, 1 = tomorrow... Counts to the next shipping day.
     ship_weekdays: 1 = Monday ... 7 = Sunday. Before same_day_until on a
     shipping day -> 0 (the feed switches early to cover sync delays)."""
+    if CFG.get("fixed_days_to_dispatch") is not None:
+        return int(CFG["fixed_days_to_dispatch"])
     local = now_utc.astimezone(ZoneInfo(CFG.get("timezone", "Europe/Kyiv")))
     days = set(CFG.get("ship_weekdays", [1, 2, 3, 4, 5]))
     h, m = map(int, CFG.get("same_day_until", "13:00").split(":"))
