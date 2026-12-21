@@ -2,15 +2,8 @@
   "brand": "Pink Elephant",
   "warehouse_id": "pe-main",
   "fixed_stock": 100,
-  "ship_weekdays": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7
-  ],
+  "fixed_days_to_dispatch": 4,
+  "ship_weekdays": [1, 2, 3, 4, 5, 6, 7],
   "same_day_until": "13:00",
   "timezone": "Europe/Kyiv",
   "warranty_type": "no",
@@ -18,11 +11,6 @@
   "max_pay_in_parts": 7,
   "country_code": "UA",
   "max_pictures": 3,
-  "package": {
-    "weight": 0.5,
-    "height": 11,
-    "width": 17,
-    "length": 24
-  },
+  "package": {"weight": 0.5, "height": 11, "width": 17, "length": 24},
   "min_offers": 5
 }
